@@ -1,0 +1,6 @@
+{
+  "name": "CarbonFolio",
+  "description": "A Sustainable Investment Behavior-Modification Platform that intercepts high-emission trades with cognitive-friction warnings and uses Gemini to suggest ecological sector-aligned alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
